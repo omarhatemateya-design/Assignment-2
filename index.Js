@@ -46,21 +46,8 @@ console.log(path.resolve("index.js"));
 
 //9.?
 console.log(path.relative("User/omar/One", "/Desktop/Asssignment 2"));
-try {
-  const data = fs.readFileSync("./async.txt", "utf8");
-  console.log(data);
-} catch (error) {
-  console.log(error);
-}
 
-fs.writeFile("./async.txt", "Async save", (err, data) => {
-  if (err) {
-    console.log(err);
-    return;
-  }
-  console.log(data);
-});
-
+//10.
 fs.unlink("./notes.txt", (err) => {
   if (err) {
     console.log(err);
@@ -69,8 +56,7 @@ fs.unlink("./notes.txt", (err) => {
   console.log("deleted successfuly");
 });
 
-console.log(fs.existsSync("./async.txt"));
-
+//11.
 try {
   const folder = fs.mkdirSync("./laaa");
   console.log(folder);
@@ -79,23 +65,44 @@ try {
   console.log(err);
 }
 
-const objos = {
-  Platform: Os.platform(),
-  Arch: Os.arch(),
-};
+//12.
+Emitter.on("start", () => {
+  console.log("Welcome event triggered!");
+});
+Emitter.emit("start");
 
+//13.
 const user = {
   Name: "Ahmed",
 };
-
-console.log(objos);
-
 Emitter.on("Logging", (user) => {
   console.log(user.Name);
 });
 Emitter.emit("Logging", user);
 
-Emitter.on("start", () => {
-  console.log("Welcome event triggered!");
+//14.
+try {
+  const data = fs.readFileSync("./async.txt", "utf8");
+  console.log(data);
+} catch (error) {
+  console.log(error);
+}
+
+//15.
+fs.writeFile("./async.txt", "Async save", (err, data) => {
+  if (err) {
+    console.log(err);
+    return;
+  }
+  console.log(data);
 });
-Emitter.emit("start");
+
+//16.
+console.log(fs.existsSync("./async.txt"));
+
+//17.
+const objos = {
+  Platform: Os.platform(),
+  Arch: Os.arch(),
+};
+console.log(objos);
