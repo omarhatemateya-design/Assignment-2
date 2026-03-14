@@ -19,12 +19,17 @@ fire("index.Js");
 console.log(
   path.basename("C:/Users/omarh/OneDrive/Desktop/Asssignment 2/index.js"),
 );
+
+//3.?
+
+
+
 ///4.
 console.log(
   path.extname("C:/Users/omarh/OneDrive/Desktop/Asssignment 2/index.js"),
 );
 
-//5.?
+//5.
 let mypath;
 function namext(mypath) {
   const parsedpath = path.parse(mypath);
